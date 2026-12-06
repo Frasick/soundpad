@@ -1,0 +1,7 @@
+# Local cache
+__pycache__/
+*.pyc
+
+# Machine-specific desktop launcher (contains a local absolute path).
+# Use soundpad.desktop.example as a template instead.
+soundpad.desktop

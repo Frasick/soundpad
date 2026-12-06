@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Soundpad
+Comment=Soundboard with tray and overlay
+# Replace /path/to/soundpad with the folder where you cloned the repo.
+Exec=/usr/bin/env bash -c 'exec "/path/to/soundpad/run.sh"'
+Icon=audio-volume-high
+Terminal=false
+Categories=Audio;Utility;
+StartupNotify=false
