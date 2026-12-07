@@ -197,3 +197,9 @@ sudo pacman -S --needed gtk4 python-gobject ffmpeg libappindicator-gtk3 pipewire
 - `pipewire-mic.sh` — создание `soundpad_mix` + `soundpad_mic` (Audio/Source/Virtual);
 - `soundpad-mic.service` — автозапуск виртуального микрофона (systemd --user);
 - `hyprland.conf` — правила окна и хоткеи для Hyprland.
+
+## Ключевые слова
+
+soundboard, soundpad, linux soundboard, hyprland soundboard, wayland soundboard,
+gtk4, pipewire, virtual microphone, discord soundboard, obs soundboard,
+arch linux, python, hotkeys, keybinds, linux audio, gaming.
