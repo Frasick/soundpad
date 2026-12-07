@@ -3,6 +3,8 @@
 **Сетка звуков на GTK4/Wayland, бинды клавиш, режимы «в динамики / в микрофон / везде»
 и настоящий виртуальный микрофон, который видят Discord, OBS и игры.**
 
+![Soundpad 2.0](https://raw.githubusercontent.com/Frasick/soundpad/main/docs/screenshot.png)
+
 ---
 
 ## 🆕 Что нового в 2.0
