@@ -4,6 +4,9 @@ set -u
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
+# Virtual mic must exist before Discord/OBS/games look for it.
+sh "$DIR/pipewire-mic.sh" >/dev/null 2>&1 || true
+
 python3 "$DIR/soundpad.py" &
 APP=$!
 

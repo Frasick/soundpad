@@ -1,0 +1,13 @@
+[Unit]
+Description=Soundpad virtual microphone (PipeWire)
+After=pipewire-pulse.service wireplumber.service
+Wants=pipewire-pulse.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=%h/.local/share/soundpad/pipewire-mic.sh
+ExecStop=/bin/sh -c 'pactl unload-module module-remap-source; pactl unload-module module-null-sink'
+
+[Install]
+WantedBy=default.target

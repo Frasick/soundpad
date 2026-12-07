@@ -87,6 +87,10 @@ class Tray:
 
         menu.append(Gtk.SeparatorMenuItem())
 
+        stop = Gtk.MenuItem(label="Stop all sounds")
+        stop.connect("activate", lambda *_: self.call("StopAll"))
+        menu.append(stop)
+
         show = Gtk.MenuItem(label="Show / hide window")
         show.connect("activate", lambda *_: self.call("ToggleWindow"))
         menu.append(show)
